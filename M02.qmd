@@ -1,0 +1,133 @@
+---
+title: "M02-In-depth Literate Programming"
+author: "Lucynda Young"
+date: '`r format(Sys.time())`'
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+    theme: cosmo
+editor: visual
+execute:
+  freeze: auto
+---
+
+------------------------------------------------------------------------
+
+# Module 02 Reflection: In-depth Literate Programming
+
+## Project Setup and File Organization
+
+**Prompt:**\
+Start a new project and Quarto file (.qmd) as you learned previously. Create a folder for this workshop on your hard drive. You may call it "M02" under the course folder. Organize your file structure, start a new RStudio project, and create a QMD file with the provided YAML header.
+
+**Response:**\
+For this module, I created a new folder called **M02** within my course directory using my computer’s file manager. I then opened RStudio and started a new project, selecting the M02 folder as the project location. This automatically generated an `.Rproj` file, which ensures that the working directory is consistently set whenever the project is opened. After creating the project, I started a new Quarto document and saved it as `M02-In-depth Literate Programming.qmd` inside the M02 folder. Because the R project file controls the working directory, no additional manual setting was required.
+
+> This workflow helped reinforce the importance of keeping projects self-contained and reproducible.
+
+## Preparing an HTML Report Using Quarto
+
+**Prompt:**\
+Prepare your report (HTML file) using Quarto and implement as many HTML features as possible, including text formatting, headings, lists, blockquotes, callouts, cross-referencing, footnotes, tables or tabsets, and code options.
+
+**Response:**\
+This document demonstrates several Quarto HTML features. For example:
+
+-   **Text formatting** such as *italics*, **bold**, and `inline code`
+
+-   **Headings** with automatic section numbering
+
+-   **Lists** (both ordered and unordered)
+
+-   **Blockquotes** for emphasis
+
+-   **Callout blocks** for notes and key ideas
+
+-   **Footnotes** for citations and clarifications^[1](https://chatgpt.com/c/697e855b-bb28-832b-bd93-ace4f311613f#user-content-fn-1)^
+
+-   **Table of contents** with controlled depth
+
+-   **Self-contained HTML output** using embedded resources
+
+Prompt 3: Essay Responses
+
+## Instructor Lecture on Quarto
+
+**Prompt:**\
+Summarize the instructor's lecture about Quarto that you found impressive. Do you see yourself using Quarto every day for your job or studies?
+
+**Response:**\
+One aspect of the instructor’s lecture that stood out to me was the emphasis on Quarto as a *literate programming* tool rather than just a reporting format. The idea that analysis, interpretation, and presentation should live together in one document was especially compelling. I can see myself using Quarto regularly for coursework, data analysis reports, and even structured note-taking, because it reduces friction between thinking, coding, and communicating results.
+
+### Posit Video on Quarto Capabilities
+
+**Prompt:**\
+Summarize the Posit video on Quarto's capabilities.
+
+**Response:**\
+The Posit video highlighted Quarto’s flexibility across output formats such as HTML, PDF, Word, and presentations. What impressed me most was how Quarto supports multiple programming languages and encourages reproducible workflows. The ability to customize themes, control code visibility, and publish directly to platforms like Quarto Pub makes it a powerful tool for both technical and non-technical communication.
+
+### Styling a Previous Assignment in Quarto
+
+**Prompt:**\
+Choose a previous class assignment in which you wrote a couple of pages. Copy it into Quarto and style it to make it nice.
+
+**Response:**\
+The following section reproduces and styles a prior written assignment titled *Case Study: Implementing a Diversity Ecosystem in City Purchasing*. The content has been reorganized using headings, lists, and emphasis to improve clarity and readability while preserving the original academic intent.
+
+Case Study: Implementing a Diversity Ecosystem in City Purchasing
+
+Exploratory Research (Chapter 4)
+
+To better understand employee skepticism toward supplier diversity initiatives, I recommend conducting **focus groups** with small groups of city employees (approximately 6–8 participants per group). Focus groups allow participants to express their feelings in their own words and respond to others’ perspectives, which helps surface shared attitudes and emotional undercurrents that may not emerge in survey data.
+
+This method is especially appropriate because many city employees have long tenure and may hold deeply rooted beliefs about fairness, leadership trust, and competing organizational priorities. A group discussion environment reveals how **social norms and informal communication** influence support for—or resistance to—diversity programs. With trained moderators, these sessions can uncover underlying values, perceived tradeoffs, and sources of misunderstanding, enabling the city’s marketing and communications teams to design messages that resonate authentically with employees.
+
+**Sample Focus Group Questions**
+
+-   When you hear about *increasing supplier diversity*, what thoughts or feelings come to mind about how it affects you or your department?
+
+-   How do you define *fairness* when it comes to how the city chooses its suppliers?
+
+-   What concerns, if any, do you have about new diversity or inclusion initiatives in city operations?
+
+-   What could city leaders do to make diversity efforts feel more relevant and beneficial to employees like you?
+
+Descriptive / Predictive Research (Chapter 5)
+
+For the quantitative phase, I recommend conducting an **anonymous employee survey** to measure how widespread the attitudes identified in the focus groups are and to predict which factors most strongly influence support for supplier diversity initiatives. The survey sample should include employees across departments, job roles, and levels of tenure.
+
+Using **stratified random sampling** will ensure adequate representation of both newer employees—who may be more open to organizational change—and longer-tenured employees, who may be more skeptical. Anonymity is critical to reduce fear of retaliation and encourage honest responses.
+
+**Sample Survey Questions**\
+*(5-point scale: Strongly Disagree – Strongly Agree)*
+
+-   **Organizational Justice:** “The city’s supplier diversity efforts will be fair to all businesses, including those already working with the city.”
+
+-   **Openness to Change:** “I am comfortable with the city trying new approaches to make purchasing more inclusive.”
+
+-   **Employee Voice & Need for Diversity:** “Hearing employee perspectives before implementing diversity programs helps ensure those efforts are effective and fair.”
+
+Secondary Research and Benchmarking
+
+A valuable source of secondary data is the **City of Chicago’s Diverse Business Development Program annual report**, which documents how the city expanded contracts with minority- and women-owned businesses while actively engaging employees and community stakeholders. Reviewing these reports can help identify measurable indicators—such as employee awareness, training participation, and supplier diversity targets—that can serve as benchmarks.
+
+Insights from Chicago and similar municipalities’ DEI reports can also inform survey design by highlighting proven drivers of employee engagement, including perceived fairness, transparency, and communication effectiveness. Comparing local survey findings against these benchmarks will allow the city to determine whether employee attitudes reflect broader municipal trends or reveal unique local barriers.
+
+### Publishing to Quarto Pub
+
+**Prompt:**\
+Publish this assignment document in an HTML file to Quarto Pub.
+
+**Response:**\
+After rendering the document to HTML, I published it to **Quarto Pub**, which provides a simple way to share my work online. Publishing the document reinforced how Quarto supports the full workflow from writing and analysis to sharing and presentation, all within a single environment.
+
+------------------------------------------------------------------------
+
+## Footnotes
+
+1.  Footnotes are useful for adding context without interrupting the main narrative. [↩](https://chatgpt.com/c/697e855b-bb28-832b-bd93-ace4f311613f#user-content-fnref-1)
